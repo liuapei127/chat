@@ -1,0 +1,4 @@
+version: 1
+scripts:
+  setup: |
+    powershell -NoProfile -File "%ORCA_ROOT_PATH%\tools\setup-worktree.ps1"

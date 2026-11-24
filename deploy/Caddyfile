@@ -1,0 +1,7 @@
+# Replace chat.example.com with a domain that points to your server.
+chat.example.com {
+    encode zstd gzip
+    reverse_proxy 127.0.0.1:8766 {
+        flush_interval -1
+    }
+}
